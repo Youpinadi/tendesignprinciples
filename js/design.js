@@ -7,7 +7,7 @@ function invertColors()
 $(document).ready(function() {
     $('h1').slabText({
             viewportBreakpoint :380,
-            maxFontSize: 200,
+            maxFontSize: 400,
     });
 
     if (Cookies.get('invert') === 'true')
