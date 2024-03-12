@@ -1,7 +1,8 @@
 body {
     margin: 12px;
     font-family: Helvetica;
-    font: 24px/1.8 "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+    font: 32px "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+    line-height: 1.6;
     width: 80%;
     text-align: justify;
     padding: 20px 0;
