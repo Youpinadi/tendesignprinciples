@@ -31,7 +31,7 @@ body.invert {
 .color-button {
     position: absolute;
     display: flex;
-    align-items: center;
+    align-items: baseline;
     justify-content: center;
     top: 16px;
     right: 16px;
