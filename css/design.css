@@ -1,53 +1,41 @@
-body
-{
+body {
     margin: 12px;
     font-family: Helvetica;
     font: 24px/1.8 "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
-    width:80%;
+    width: 80%;
     text-align: justify;
-    padding:20px 0;
+    padding: 20px 0;
     max-width: 720px;
-    margin:0 auto;
+    margin: 0 auto;
     color: #222;
     margin-bottom: 32px;
 }
 
 
-body.normal
-{
-    background-color: #FCFCFC;
-    color: #222;
-}
-body.normal .button
-{
-    background-color: #222;
-    color: #FCFCFC;
-}
-
-body.invert
-{
-    background-color: #222;
-    color: #FCFCFC;
-}
-body.invert .button
-{
+body.normal {
     background-color: #FCFCFC;
     color: #222;
 }
 
-#color
-{
+body.normal .button {
+    background-color: #222;
+    color: #FCFCFC;
+}
+
+body.invert {
+    background-color: #222;
+    color: #FCFCFC;
+}
+
+body.invert .button {
+    background-color: #FCFCFC;
+    color: #222;
+}
+
+.color-button {
     float: right;
     margin-top: 8px;
     margin-right: 6px;
-}
-
-iframe
-{
-    margin-left: 6px;
-}
-.button
-{
     width: 30px;
     height: 30px;
     font-size: 18px;
@@ -57,24 +45,23 @@ iframe
     vertical-align: middle;
     -moz-border-radius: 10px;
     -webkit-border-radius: 10px;
-    border-radius: 15px;
+    border-radius: 50%;
     cursor: pointer;
+
 }
 
-h1
-{
-    text-align:left;
-    font-family: "league-gothic-1","league-gothic-2", Impact;
+h1 {
+    text-align: left;
+    font-family: "league-gothic-1", "league-gothic-2", Impact;
     text-transform: uppercase;
-    line-height:1;
-    font-size:300%;
+    line-height: 1;
+    font-size: 300%;
     /* Remember to set the correct font weight if using fontface */
-    font-weight:normal;
+    font-weight: normal;
 }
 
 
-p img
-{
+p img {
     float: left;
     background-color: #FFFFFF;
     margin-right: 24px;
@@ -85,24 +72,20 @@ p img
 }
 
 
-.slabtexted .slabtext
-{
-    display:-moz-inline-box;
-    display:inline-block
-    white-space:nowrap;
-}
-.slabtextinactive .slabtext
-{
-    display:inline;
-    white-space:normal;
-    font-size:1em !important;
-    letter-spacing:inherit !important;
-    word-spacing:inherit !important;
-    *letter-spacing:0 !important;
-    *word-spacing:0 !important;
-}
-.slabtextdone .slabtext
-{
-    display:block
+.slabtexted .slabtext {
+    display: -moz-inline-box;
+    display: inline-block;
+    white-space: nowrap;
 }
 
+.slabtextinactive .slabtext {
+    display: inline;
+    white-space: normal;
+    font-size: 1em !important;
+    letter-spacing: inherit !important;
+    word-spacing: inherit !important;
+}
+
+.slabtextdone .slabtext {
+    display: block
+}
