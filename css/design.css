@@ -58,8 +58,12 @@ h1 {
     font-size: 300%;
     /* Remember to set the correct font weight if using fontface */
     font-weight: normal;
+    margin-bottom: 0px;
 }
 
+p {
+    margin-top: 0px;
+}
 
 p img {
     float: left;
