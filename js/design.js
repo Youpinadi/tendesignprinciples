@@ -15,7 +15,7 @@ $(document).ready(function() {
         $('body').addClass('invert');
     }
 
-    $('#color').click(function(){
+    $('.color-button').click(function(){
         invertColors();
     });
 });
