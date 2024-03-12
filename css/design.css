@@ -18,7 +18,7 @@ body.normal {
     color: #222;
 }
 
-body.normal .button {
+body.normal .color-button {
     background-color: #222;
     color: #FCFCFC;
 }
@@ -29,19 +29,16 @@ body.invert {
 }
 
 .color-button {
-    float: right;
-    margin-top: 8px;
-    margin-right: 6px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 16px;
+    right: 16px;
     width: 30px;
     height: 30px;
     font-size: 18px;
-    line-height: 26px;
     font-weight: bold;
-    text-align: center;
-    vertical-align: middle;
-    -moz-border-radius: 10px;
-    -webkit-border-radius: 10px;
-    border-radius: 50%;
     cursor: pointer;
 }
 
