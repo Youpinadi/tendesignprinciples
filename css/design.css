@@ -27,11 +27,6 @@ body.invert {
     color: #FCFCFC;
 }
 
-body.invert .button {
-    background-color: #FCFCFC;
-    color: #222;
-}
-
 .color-button {
     float: right;
     margin-top: 8px;
@@ -47,8 +42,13 @@ body.invert .button {
     -webkit-border-radius: 10px;
     border-radius: 50%;
     cursor: pointer;
-
 }
+
+body.invert .color-button {
+    background-color: #FCFCFC;
+    color: #222;
+}
+
 
 h1 {
     text-align: left;
