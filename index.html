@@ -1,83 +1,91 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>10 principles of design - Dieter Rams</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ten principles for good design – Dieter Rams</title>
+    <meta name="description" content="Dieter Rams' ten principles for good design.">
     <meta name="author" content="Nadir Kadem">
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/3.0.5/js.cookie.min.js" integrity="sha512-nlp9/l96/EpjYBx7EP7pGASVXNe80hGhYAUrjeXnu/fyF5Py0/RXav4BBNs7n5Hx1WFhOEOWSAVjGeC3oKxDVQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>    <script src="js/design.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/slabText/2.3/jquery.slabtext.min.js" integrity="sha512-KvqO31+3k5DWSzlPDNQrunYR1YRE25tgOy4tbb72uVkjWM/xVrSKEVsmKXKPy0fT9icZ54A1U4tC9xDzfDXO7g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <meta name="color-scheme" content="light dark">
+    <meta property="og:title" content="Ten principles for good design – Dieter Rams">
+    <meta property="og:description" content="Good design is innovative, useful, aesthetic, understandable, unobtrusive, honest, durable, thorough, environmentally friendly – and as little design as possible.">
+    <meta property="og:image" content="https://youpinadi.github.io/tendesignprinciples/img/Dieter-Rams.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23222'/><text x='50' y='76' font-family='Impact,sans-serif' font-size='70' text-anchor='middle' fill='%23fcfcfc'>10</text></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/design.css">
 
-    <link rel="stylesheet" href="css/design.css" type="text/css" charset="utf-8"/>
+    <!-- Apply the saved theme before first paint, to avoid a flash. -->
+    <script>
+        try {
+            var theme = localStorage.getItem('theme');
+            if (theme) document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+    </script>
+    <script src="js/design.js" defer></script>
 </head>
-<body class="normal">
-<div class="color-button" title="invert colors">a</div>
+<body>
+<button class="theme-toggle" type="button" aria-label="Invert colors" title="Invert colors">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+</button>
 
-<h1>Good design is innovative</h1>
-<p>
-The possibilities for innovation are not, by any means, exhausted. Technological development is always offering new opportunities for innovative design. But innovative design always develops in tandem with innovative technology, and can never be an end in itself.
-</p>
+<main>
+    <header>
+        <p class="kicker">Dieter Rams · Ten principles for good design</p>
+    </header>
 
-<h1>Good design <br/>makes a product useful</h1>
-<p>
-A product is bought to be used. It has to satisfy certain criteria, not only functional, but also psychological and aesthetic. Good design emphasises the usefulness of a product whilst disregarding anything that could possibly detract from it.
-</p>
+    <ol class="principles">
+        <li>
+            <h2>Good design is innovative</h2>
+            <p>The possibilities for innovation are not, by any means, exhausted. Technological development is always offering new opportunities for innovative design. But innovative design always develops in tandem with innovative technology, and can never be an end in itself.</p>
+        </li>
+        <li>
+            <h2>Good design makes a product useful</h2>
+            <p>A product is bought to be used. It has to satisfy certain criteria, not only functional, but also psychological and aesthetic. Good design emphasises the usefulness of a product whilst disregarding anything that could possibly detract from it.</p>
+        </li>
+        <li>
+            <h2>Good design is aesthetic</h2>
+            <p>The aesthetic quality of a product is integral to its usefulness because products we use every day affect our person and our well-being. But only well-executed objects can be beautiful.</p>
+        </li>
+        <li>
+            <h2>Good design helps a product to be understood</h2>
+            <p>It clarifies the product’s structure. Better still, it can make the product talk. At best, it is self-explanatory.</p>
+        </li>
+        <li>
+            <h2>Good design is unobtrusive</h2>
+            <p>Products fulfilling a purpose are like tools. They are neither decorative objects nor works of art. Their design should therefore be both neutral and restrained, to leave room for the user’s self-expression.</p>
+        </li>
+        <li>
+            <h2>Good design is honest</h2>
+            <p>It does not make a product more innovative, powerful or valuable than it really is. It does not attempt to manipulate the consumer with promises that cannot be kept.</p>
+        </li>
+        <li>
+            <h2>Good design is durable</h2>
+            <p>It avoids being fashionable and therefore never appears antiquated. Unlike fashionable design, it lasts many years – even in today’s throwaway society.</p>
+        </li>
+        <li>
+            <h2>Good design is consistent to the last detail</h2>
+            <p>Nothing must be arbitrary or left to chance. Care and accuracy in the design process show respect towards the consumer.</p>
+        </li>
+        <li>
+            <h2>Good design is concerned with the environment</h2>
+            <p>Design makes an important contribution to the preservation of the environment. It conserves resources and minimises physical and visual pollution throughout the lifecycle of the product.</p>
+        </li>
+        <li>
+            <h2>Good design is as little design as possible</h2>
+            <p>Less, but better – because it concentrates on the essential aspects, and the products are not burdened with non-essentials. Back to purity, back to simplicity.</p>
+        </li>
+    </ol>
 
-<h1>Good design is aesthetic</h1>
-<p>
-The aesthetic quality of a product is integral to its usefulness because products we use every day affect our person and our well-being. But only well-executed objects can be beautiful.
-</p>
-
-<h1>Good design helps a product to be understood</h1>
-<p>
-It clarifies the product’s structure. Better still, it can make the product talk. At best, it is self-explanatory.
-</p>
-
-<h1>Good design is unobtrusive</h1>
-<p>
-Products fulfilling a purpose are like tools. They are neither decorative objects nor works of art. Their design should therefore be both neutral and restrained, to leave room for the user’s self-expression.
-</p>
-
-<h1>Good design is honest</h1>
-<p>
-It does not make a product more innovative, powerful or valuable than it really is. It does not attempt to manipulate the consumer with promises that cannot be kept.
-</p>
-
-<h1>Good design is durable</h1>
-<p>
-It avoids being fashionable and therefore never appears antiquated. Unlike fashionable design, it lasts many years – even in today’s throwaway society.
-</p>
-
-<h1>Good design is consistent to the last detail</h1>
-<p>
-Nothing must be arbitrary or left to chance. Care and accuracy in the design process show respect towards the consumer.
-</p>
-
-<h1>Good design is concerned with the environment</h1>
-<p>
-Design makes an important contribution to the preservation of the environment. It conserves resources and minimises physical and visual pollution throughout the lifecycle of the product.
-</p>
-
-
-<h1>Good design is as little design as possible</h1>
-<p>
-Less, but better – because it concentrates on the essential aspects, and the products are not burdened with non-essentials. Back to purity, back to simplicity.
-</p>
-
-<div style="margin-top: 128px; font-size: 18px;">
-  <div style="display: flex; align-items: flex-start; gap: 24px;">
-      <img class="picture" src="img/Dieter-Rams.jpg"/>
-      <div>
-          <h1 style="margin-top: 0px">Dieter Rams</h1>
-          As head of design at Braun, the German consumer electronics manufacturer, Dieter Rams emerged as one of the most influential industrial designers of the late 20th century by defining an elegant, legible, yet rigorous visual language for its products.    
-      </div>
-  </div>
-</div>
+    <footer class="author">
+        <img src="img/Dieter-Rams.jpg" alt="Portrait of Dieter Rams" width="350" height="350">
+        <div>
+            <h2>Dieter Rams</h2>
+            <p>As head of design at Braun, the German consumer electronics manufacturer, Dieter Rams emerged as one of the most influential industrial designers of the late 20th century by defining an elegant, legible, yet rigorous visual language for its products.</p>
+        </div>
+    </footer>
+</main>
 </body>
 </html>
