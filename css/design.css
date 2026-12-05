@@ -71,15 +71,6 @@ main {
     margin-bottom: clamp(56px, 10vw, 120px);
 }
 
-.principles li::before {
-    content: counter(list-item, decimal-leading-zero);
-    display: block;
-    margin-bottom: 0.4em;
-    font-size: 0.6em;
-    font-weight: 400;
-    letter-spacing: 0.08em;
-    color: var(--muted);
-}
 
 h2 {
     margin: 0 0 0.35em;
